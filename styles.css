@@ -77,6 +77,11 @@ section > p { margin: 0; }
 .paper-citation cite { color: #78533d; }
 .paper-authors strong { color: #202124; }
 .doi { overflow-wrap: anywhere; }
+.paper .paper-dedication {
+  margin-block: .3rem .45rem;
+  color: #4b5f70;
+  font: italic 1rem/1.5 Georgia, "Times New Roman", serif;
+}
 .paper .paper-summary {
   margin-block: .4rem .3rem;
   padding-inline-start: .75rem;
